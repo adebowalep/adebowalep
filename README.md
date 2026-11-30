@@ -104,7 +104,6 @@ Currently focused on evaluation and robustness in computer vision, lakehouse dat
 | 🤖 | [**Agentic Project Management Workflow**](https://github.com/adebowalep/ai-agentic-project-management-workflow) | Multi-agent LLM workflow from product spec to user stories and task plan | Python · OpenAI · Agentic AI |
 | 🛡️ | [**OmniTrainer: Multimodal Moderation**](https://github.com/adebowalep/-Omnitrainer-multimodal-moderation) | Moderation agents for text, image, audio and video with a test suite | Python · Multimodal AI · Agents |
 
-Several projects start from Udacity course briefs; each README says what was supplied and what is mine.
 
 ---
 
